@@ -1,0 +1,12 @@
+{
+ "junta": "j-0323",
+ "notas": "Comité lunes\n- Hotel Mirador Azul pide 40 sillas para el 15 de abril. Tomás confirma si alcanza la madera, a más tardar el miércoles\n- La sierra: se compra reconstruida, no más de 180 mil. Óscar cierra la compra en dos semanas\n- alguien tiene que revisar las quejas de barniz\n- Lo de la tienda en línea se pasa al 11 de mayo\n- Ver lo del comedor de empleados (luego)\n",
+ "propuestas": [
+  { "tipo": "nuevo", "texto": "Confirmar si alcanza la madera para las 40 sillas de Hotel Mirador Azul.", "responsable": "tomas", "fecha": "2026-03-25", "fecha_dice": "a más tardar el miércoles", "cita": "Hotel Mirador Azul pide 40 sillas para el 15 de abril. Tomás confirma si alcanza la madera, a más tardar el miércoles" },
+  { "tipo": "decision", "acuerdo": "a1", "texto": "La sierra se compra reconstruida, por no más de $180 mil.", "cita": "La sierra: se compra reconstruida, no más de 180 mil. Óscar cierra la compra en dos semanas" },
+  { "tipo": "nuevo", "texto": "Cerrar la compra de la sierra reconstruida.", "responsable": "oscar", "fecha": "2026-04-06", "fecha_dice": "en dos semanas", "cita": "La sierra: se compra reconstruida, no más de 180 mil. Óscar cierra la compra en dos semanas" },
+  { "tipo": "nuevo", "texto": "Revisar las quejas de barniz.", "responsable": null, "fecha": null, "pregunta": "Las notas dicen «alguien». ¿Quién revisa las quejas y para cuándo?", "pregunta_por": "responsable", "cita": "alguien tiene que revisar las quejas de barniz" },
+  { "tipo": "cambio_de_fecha", "acuerdo": "a7", "fecha": "2026-05-11", "fecha_dice": "al 11 de mayo", "cita": "Lo de la tienda en línea se pasa al 11 de mayo" }
+ ],
+ "no_tomados": [{ "cita": "Ver lo del comedor de empleados (luego)", "motivo": "Quedó para después" }]
+}

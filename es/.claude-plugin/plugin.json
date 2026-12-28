@@ -1,0 +1,12 @@
+{
+  "name": "acuerdos",
+  "version": "1.0.0",
+  "description": "Arma en la computadora de la persona una app para dar seguimiento a los acuerdos de una junta: responsables, fechas, atrasos, minuta y recordatorios. Úsala cuando pida armar o actualizar su app de acuerdos, o convertir las notas de su junta en pendientes.",
+  "author": {
+    "name": "Anotado",
+    "url": "https://anotado.ai"
+  },
+  "license": "SUL-1.0",
+  "homepage": "https://anotado.ai/app/acuerdos-de-la-junta/",
+  "repository": "https://github.com/Anotado-AI/acuerdos-de-la-junta"
+}

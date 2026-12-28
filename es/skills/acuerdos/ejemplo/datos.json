@@ -1,0 +1,27 @@
+{
+ "serie": "Comité de los lunes",
+ "personas": [
+  { "id": "elena", "nombre": "Elena Robledo Paz", "puesto": "Directora general", "area": "Dirección" },
+  { "id": "tomas", "nombre": "Tomás Ibarra Luna", "puesto": "Gerente de Producción", "area": "Producción" },
+  { "id": "nadia", "nombre": "Nadia Cervantes Ríos", "puesto": "Gerente de Ventas", "area": "Ventas" },
+  { "id": "oscar", "nombre": "Óscar Medina Vela", "puesto": "Compras", "area": "Compras" },
+  { "id": "irene", "nombre": "Irene Solís Mora", "puesto": "Administración", "area": "Administración" }
+ ],
+ "juntas": [
+  { "id": "j-0302", "serie": "Comité de los lunes", "fecha": "2026-03-02", "asistentes": ["elena", "tomas", "nadia", "oscar", "irene"], "faltaron": [], "cerrada": true },
+  { "id": "j-0309", "serie": "Comité de los lunes", "fecha": "2026-03-09", "asistentes": ["elena", "tomas", "nadia", "irene"], "faltaron": ["oscar"], "cerrada": true },
+  { "id": "j-0316", "serie": "Comité de los lunes", "fecha": "2026-03-16", "asistentes": ["elena", "tomas", "nadia", "oscar", "irene"], "faltaron": [], "cerrada": true },
+  { "id": "j-0323", "serie": "Comité de los lunes", "fecha": "2026-03-23", "asistentes": ["elena", "tomas", "nadia", "oscar", "irene"], "faltaron": [], "cerrada": false }
+ ],
+ "acuerdos": [
+  { "id": "a1", "texto": "Cotizar la sierra nueva con dos fabricantes.", "responsable": "oscar", "fecha": "2026-03-09", "junta": "j-0302", "creado": "2026-03-02", "cambios": [{ "dia": "2026-03-09", "fecha": "2026-03-16" }, { "dia": "2026-03-16", "fecha": "2026-03-20" }], "avances": [{ "dia": "2026-03-16", "que": "decision", "de": "elena", "texto": "Óscar pregunta si se compra nueva o reconstruida." }], "cumplido": null, "cancelado": null, "tema": "Planta" },
+  { "id": "a2", "texto": "Bajar a tres días la entrega de comedores.", "responsable": "tomas", "fecha": "2026-03-16", "junta": "j-0302", "creado": "2026-03-02", "cambios": [], "avances": [{ "dia": "2026-03-16", "que": "persona", "de": "oscar", "texto": "Falta que llegue el herraje." }], "cumplido": null, "cancelado": null, "tema": "Entregas" },
+  { "id": "a3", "texto": "Mandar la lista de clientes que no han vuelto a comprar.", "responsable": "nadia", "fecha": "2026-03-09", "junta": "j-0302", "creado": "2026-03-02", "cambios": [], "cumplido": { "dia": "2026-03-06", "nota": "La lista está en la carpeta de ventas." }, "cancelado": null, "tema": "Ventas" },
+  { "id": "a4", "texto": "Renovar el seguro de la bodega.", "responsable": "irene", "fecha": "2026-03-13", "junta": "j-0309", "creado": "2026-03-09", "cambios": [], "cumplido": { "dia": "2026-03-17", "nota": null }, "cancelado": null, "tema": "Administración" },
+  { "id": "a5", "texto": "Visitar a Hotel Mirador Azul para el pedido de temporada.", "responsable": "nadia", "fecha": "2026-03-23", "junta": "j-0316", "creado": "2026-03-16", "cambios": [], "cumplido": null, "cancelado": null, "tema": "Ventas" },
+  { "id": "a6", "texto": "Contar la madera de pino que hay en patio.", "responsable": "tomas", "fecha": "2026-03-27", "junta": "j-0316", "creado": "2026-03-16", "cambios": [], "cumplido": null, "cancelado": null, "tema": "Planta" },
+  { "id": "a7", "texto": "Abrir la tienda en línea.", "responsable": "nadia", "fecha": "2026-04-20", "junta": "j-0309", "creado": "2026-03-09", "cambios": [], "cumplido": null, "cancelado": null, "tema": "Ventas" },
+  { "id": "a8", "texto": "Cambiar de paquetería para las entregas foráneas.", "responsable": "oscar", "fecha": "2026-03-16", "junta": "j-0309", "creado": "2026-03-09", "cambios": [], "cumplido": null, "cancelado": { "dia": "2026-03-16", "motivo": "La paquetería de hoy bajó su tarifa." }, "tema": "Entregas" },
+  { "id": "a9", "texto": "Poner al día los precios del catálogo.", "responsable": null, "fecha": "2026-03-30", "junta": "j-0316", "creado": "2026-03-16", "cambios": [], "cumplido": null, "cancelado": null, "tema": "Ventas" }
+ ]
+}

@@ -1,0 +1,19 @@
+/* Lo que es de la empresa: su nombre, su color y su letra. Se carga al final, así que lo que pongas aquí gana.
+   Para cambiarlo, copia este archivo a app/propio.css, en la carpeta de la persona, y cámbialo ahí: así una actualización del paquete no lo borra. */
+:root {
+  /* El nombre de la empresa, entre comillas. Sale arriba y en lo que se imprime. Vacío, sale el nombre de la junta. */
+  --empresa: "";
+  /* Cómo se llama la app, y su nombre corto para el celular. */
+  --app: "Acuerdos de la junta";
+  --app-corto: "Acuerdos";
+}
+
+/* Basta con un color: quita los asteriscos y pon el de la empresa. Lo siguen el fondo, los botones y las gráficas.
+   Que sea oscuro, para que la letra blanca se lea encima. Si el de la empresa es claro, usa uno más oscuro de la misma familia. */
+/* :root { --azul: #0A5FB4; } */
+
+/* La letra: una que ya tenga la computadora, o un archivo .woff2 en app/letras/. */
+/* @font-face { font-family: "La nuestra"; src: url(./letras/la_nuestra.woff2) format("woff2"); } */
+/* body { font-family: "La nuestra", Inter, sans-serif; } */
+
+/* El rojo, el ámbar y el verde dicen atrasado, vence hoy y cumplido. Esos no se cambian. */
